@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Dama estilismo canino-Presupuesto</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#presupuesto" class="nav-logo">
+            <img src="../img/logo2.png" alt="Logo">
+        </a>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="./galeria.html">Galeria</a></li>
+            <li><a class="active" href="#presupuesto.html">Presupuesto</a></li>
+            <li><a href="./contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h2>Déjalos disfrutar.</h2>
+            <p>Nosotros nos encargamos del resto.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/34600000000" target="_blank" class="btn-primary">Pedir cita</a>
+                <a href="../index.html" class="btn-secondary">Ver Servicios</a>
+            </div>
+        </div>
+    </header>
+
+     <main> 
+                                                                
+        <form id="formPresupuesto">
+            <section class="card glass-card">
+                <h2>Datos de Contacto</h2>
+                <div class="input-grid">
+                    <div class="field">
+                        <input type="text" id="nombre" placeholder="Tu Nombre" required>
+                        <span class="error" id="err-nombre"></span>
+                    </div>
+                    <div class="field">
+                        <input type="text" id="apellido" placeholder="Tu Apellido" required>
+                        <span class="error" id="err-apellido"></span>
+                    </div>
+                    <div class="field">
+                        <input type="tel" id="telefono" placeholder="Teléfono" required>
+                        <span class="error" id="err-telefono"></span>
+                    </div>
+                    <div class="field">
+                        <input type="email" id="email" placeholder="Email" required>
+                        <span class="error" id="err-email"></span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="card glass-card">
+                <h2> Configuración del Servicio</h2>
+
+                <div class="field">
+                    <label>Servicio:</label>
+                    <select id="producto">
+                        <option value="0" data-horas="0">Selecciona...</option>
+                        <option value="25" data-horas="1">Baño y Secado (1h) - 25€</option>
+                        <option value="45" data-horas="2.5">Corte y Estilo (2.5h) - 45€</option>
+                        <option value="70" data-horas="4">Spa Completo (4h) - 70€</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label>Reserva con antelación (semanas):</label>
+                    <input type="number" id="plazo" value="1" min="1">
+                    <small id="info-horas"></small>
+                </div>
+
+                <div class="field">
+                    <label>Extras:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" class="extra" value="5"> Corte de Uñas (+5€)</label>
+                        <label><input type="checkbox" class="extra" value="10"> Limpieza Dental (+10€)</label>
+                        <label><input type="checkbox" class="extra" value="15"> Antiparasitario (+15€)</label>
+                    </div>
+                </div>
+
+                <div class="total-container">
+                    <h3>Total Estimado: <span id="total">0</span>€</h3>
+                </div>
+            </section>
+
+            <section class="card glass-card">
+                <h2> Aceptacion y Envio</h2>
+                <div class="field">
+                    <label class="check-label">
+                        <input type="checkbox" id="privacidad" required> Acepto las condiciones de privacidad
+                    </label>
+                </div>
+                <div class="btn-group">
+                    <button type="reset" id="btnReset" class="btn-secondary">Limpiar</button>
+                    <button type="submit" class="btn-primary">Enviar Formulario</button>
+                </div>
+            </section>
+        </form>
+
+    </main>
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>La Dama</h2>
+                <p>calle Nóvel (Pol. Ind. Pisa),5,41927Mairena Del Aljarafe, SEVILLA</p>
+                <p>&copy; 2026 Todos los derechos reservados.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="//es-la.facebook.com/"> <img src="../img/logoface.svg" alt="logo face" width="40"
+                            height="40"> </a>
+                    <a href="https://www.instagram.com/"> <img src="../img/logoinsta.svg" alt="logo de instagran"
+                            width="40" height="40"></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <nav class="footer-legal">
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Privacidad</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+                                   <!-- script -->
+    <script src="../js/menu.js"></script>
+    <script src="../js/presupuesto.js"></script>
+</body>
+
+</html>

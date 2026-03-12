@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Dama estilismo canino-inicio</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./favicon.png">
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="#inicio" class="nav-logo">
+      <img src="./img/logo2.png" alt="logo">
+    </a>
+    <button class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a class="active" href="#inicio">Inicio</a></li>
+      <li><a href="./views/galeria.html">Galeria</a></li>
+      <li><a href="./views/presupuesto.html">Presupuesto</a></li>
+      <li><a href="./views/contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  <header class="hero">
+    <div class="hero-content">
+      <h2>Déjalos disfrutar.</h2>
+      <p>Nosotros nos encargamos del resto.</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/34600000000" target="_blank" class="btn-primary">Pedir cita</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="seccion-galeria">
+      <h2>Nuestro Equipo</h2>
+      <div class="equipo-flex">
+        <div class="card-container">
+          <img src="./img/veterinaria-seria.png" class="img-main" alt="mujer seria">
+          <img src="./img/veterinaria-sonriente.png" class="img-hover" alt="mujer sonriendo">
+          <div class="pestaña">Hola soy Carmen.</div>
+        </div>
+        <div class="card-container">
+          <img src="./img/veterinaria-seria2.png" class="img-main" alt="mujer seria">
+          <img src="./img/veterinaria-sonriente2.png" class="img-hover" alt="mujer sonriendo">
+          <div class="pestaña">Hola soy Paula.</div>
+        </div>
+      </div>
+    </section>
+    <section id="inicio" class="section">
+      <h2>Servicios de Peluquería para mascota en Mairena del Aljarafe</h2>
+      <p>En La Dama, nos especializamos en ofrecer servicios integrales para el cuidado de tu perro en Mairena del
+        Aljarafe. Sabemos lo importante que es para ti que tu mascota esté siempre bien cuidada, limpia y con un aspecto
+        impecable. Por eso, hemos diseñado una variedad de servicios personalizados para garantizar su bienestar.</p>
+    </section>
+
+    <section id="servicios" class="section grid-services">
+      <div class="card">
+        <h3>Baño y arreglo profesional para todo tipo de razas</h3>
+        <p>Nuestro servicio de baño y arreglo es perfecto para mantener a tu mascota fresca y limpia. Utilizamos
+          productos específicos para cada tipo de piel y pelaje, asegurando que tu perro disfrute de una experiencia
+          relajante. Desde el lavado hasta el secado, cuidamos cada detalle para que tu perro esté cómodo y feliz.</p>
+      </div>
+      <div class="card">
+        <h3>Corte a tijera, máquina y Stripping para pelajes específicos</h3>
+        <p>Ya sea que tu perro necesite un corte a tijera, máquina o Stripping, nuestro equipo de profesionales se
+          encargará de realizar el estilo adecuado para su tipo de pelaje. El Stripping es ideal para razas de pelo
+          duro, ayudando a mantener el pelaje saludable y en perfecto estado.</p>
+      </div>
+      <div class="card">
+        <h3>RECOGIDA A DOMICILIO</h3>
+        <p>Además, ofrecemos un servicio de recogida y entrega a domicilio, brindándote mayor comodidad si no puedes
+          llevar a tu mascota personalmente a nuestro salón. Así, tu perro recibirá su sesión de peluquería sin que
+          tengas que preocuparte por el transporte.
+          Para quienes necesitan dejar a su mascota por un periodo más largo, contamos con un servicio de guardería
+          donde cuidaremos de tu perro como si fuera nuestro. Y mientras esperas, puedes disfrutar de nuestra tienda y
+          sala de espera, donde ofrecemos productos y accesorios para tu mascota. </p>
+      </div>
+    </section>
+
+    <aside id="noticias" class="section">
+      <h2>Actualidad Animal NEWS</h2>
+      <div id="news-container" class="news-grid">
+        <p>Cargando últimas noticias...</p>
+      </div>
+    </aside>
+    <section id="contacto" class="section">
+      <h2>Visítanos</h2>
+      <a href="./views/contacto.html">calle Nóvel (Pol. Ind. Pisa),5,41927Mairena Del Aljarafe, SEVILLA.</a>
+
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h2>La Dama</h2>
+        <p>calle Nóvel (Pol. Ind. Pisa),5,41927Mairena Del Aljarafe, SEVILLA</p>
+        <p>&copy; 2026 Todos los derechos reservados.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Síguenos</h3>
+        <div class="social-icons">
+          <a href="//es-la.facebook.com/"> <img src="./img/logoface.svg" alt="logo face" width="40" height="40"> </a>
+          <a href="https://www.instagram.com/"> <img src="./img/logoinsta.svg" alt="logo de instagran" width="40"
+              height="40"></a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Legal</h3>
+        <nav class="footer-legal">
+          <a href="#">Aviso Legal</a>
+          <a href="#">Cookies</a>
+          <a href="#">Privacidad</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+                                <!-- script -->
+  <script src="./js/menu.js"></script>
+  <script src="./js/noticias.js"></script>
+</body>
+
+</html>

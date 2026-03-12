@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Dama estilismo canino-Galeria</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#galeria" class="nav-logo">
+            <img src="../img/logo2.png" alt="Logo">
+        </a>
+
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a class="active" href="#galeria.html">Galeria</a></li>
+                <li><a href="./presupuesto.html">Presupuesto</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h2>Déjalos disfrutar.</h2>
+            <p>Nosotros nos encargamos del resto.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/34600000000" target="_blank" class="btn-primary">Pedir cita</a>
+                <a href="../index.html" class="btn-secondary">Ver Servicios</a>
+            </div>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="carousel-container">
+            <h2>Nuestras instalaciones</h2>
+            <p>Una muestra de nuestras intalaciones.</p>
+
+            <div class="carousel-viewport">
+                <div class="carousel-track">
+
+                    <img src="../img/recepcion.png" alt="Paisaje 3">
+                    <img src="../img/zona-guarde.png" alt="guarderia perruna">
+                    <img src="../img/instala-bañera.png" alt="bañera peluqueria">
+                    <img src="../img/mesadecorte.png" alt="mesa de corte">
+                </div>
+                                                           <!-- Evento html-->
+                <button class="btn-carousel prev" onclick="changeSlide(-1)"></button>
+                <button class="btn-carousel next" onclick="changeSlide(1)"></button>
+            </div>
+        </section>
+
+        <section class="carousel-container">
+            <h2>Algunos de nuestros perretes</h2>
+            <p>Más guapos no los hay.</p>
+
+            <div class="carousel-viewport">
+                <div class="carousel-track">
+                    <img src="../img/perro-secandose.png" alt="perro secandose">
+                    <img src="../img/perro-banandose.png" alt="perro bañandose">
+                    <img src="../img/corte-tijera.png" alt="corte con tijeras">
+                    <img src="../img/cortar-una.png" alt="corte de uñas">
+                </div>
+                                                           <!-- Evento html-->
+                <button class="btn-carousel prev" onclick="changeSlide(-1)"></button>
+                <button class="btn-carousel next" onclick="changeSlide(1)"></button>
+
+
+            </div>
+        </section>
+
+    </main>
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>La Dama</h2>
+                <p>calle Nóvel (Pol. Ind. Pisa),5,41927Mairena Del Aljarafe, SEVILLA</p>
+                <p>&copy; 2026 Todos los derechos reservados.</p>
+            </div>
+
+
+
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="//es-la.facebook.com/"> <img src="../img/logoface.svg" alt="logo face" width="40"
+                            height="40"> </a>
+                    <a href="https://www.instagram.com/"> <img src="../img/logoinsta.svg" alt="logo de instagran"
+                            width="40" height="40"></a>
+                </div>
+
+            </div>
+
+
+
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <nav class="footer-legal">
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Privacidad</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+                                        <!-- script -->
+    <script src="../js/menu.js"></script>
+    <script src="../js/galeria.js"></script>
+
+</body>
+
+</html>

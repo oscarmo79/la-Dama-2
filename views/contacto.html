@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Dama estilismo canino-Contacto</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <!--Mapa base -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!--rutas-->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#contacto" class="nav-logo">
+            <img src="../img/logo2.png" alt="Logo">
+        </a>
+
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./galeria.html">Galeria</a></li>
+                <li><a href="./presupuesto.html">Presupuesto</a></li>
+                <li><a class="active" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h2>Déjalos disfrutar.</h2>
+            <p>Nosotros nos encargamos del resto.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/34600000000" target="_blank" class="btn-primary">Pedir cita</a>
+                <a href="../index.html" class="btn-secondary">Ver Servicios</a>
+            </div>
+        </div>
+    </header>
+    <main>
+
+        <div class="contact-container">
+
+            <section class="info-card">
+                <h2>Datos de Contacto</h2>
+
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Dirección</h3>
+                        <p>Calle Nóvel,5<br>41927 Mairena Del Aljarafe, Sevilla</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h3>Teléfono</h3>
+                        <p>613 70 53 65</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email</h3>
+                        <p>peluqueriacaninaladama@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h3>Horario</h3>
+                        <p>Lunes a Viernes: 09:00 - 20:00<br>Sábados: 10:00 - 14:00</p>
+                    </div>
+                </div>
+                <div class="route-section">
+                    <h3><i class="fas fa-directions"></i> ¿Cómo llegar?</h3>
+                    <div class="route-inputs">
+                        <input type="text" id="origin-input" placeholder="Escribe tu calle o ciudad...">
+                        <button id="btn-calculate-route" class="btn-route">
+                            <i class="fas fa-route"></i> Calcular Ruta
+                        </button>
+                        <button id="btn-my-location" class="btn-location">
+                            <i class="fas fa-crosshairs"></i> Usar mi ubicación actual
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="map-wrapper">
+                <div id="map"></div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>La Dama</h2>
+                <p>calle Nóvel (Pol. Ind. Pisa),5,41927Mairena Del Aljarafe, SEVILLA</p>
+                <p>&copy; 2026 Todos los derechos reservados.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="//es-la.facebook.com/"> <img src="../img/logoface.svg" alt="logo face" width="40"
+                            height="40"> </a>
+                    <a href="https://www.instagram.com/"> <img src="../img/logoinsta.svg" alt="logo de instagran"
+                            width="40" height="40"></a>
+                </div>
+
+            </div>
+
+
+
+            <div class="footer-section">
+                <h2>Legal</h2>
+                <nav class="footer-legal">
+                    <a href="#">Aviso Legal</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Privacidad</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- script -->
+    <script src="../js/menu.js"></script>
+    <!-- Mapa base -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Rutas -->
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="../js/mapa.js"></script>
+</body>
+
+</html>
